@@ -1,0 +1,5 @@
+This keylogger program was developed for educational purposes only as part of the Arch Technologies Cyber Security Internship.
+
+The objective of this task is to understand how keystroke logging works and to analyze the security risks associated with such attacks.
+
+The program logs keystrokes locally on the user's own system and does not transmit or misuse any data.
